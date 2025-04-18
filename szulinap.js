@@ -13,10 +13,15 @@ document.addEventListener("DOMContentLoaded", function () {
     // You can also add additional logic or function calls here to start the animation
     if (!flowerContainer.classList.contains("hidden")) {
       setTimeout(() => {
+        document.getElementById("flowerContainer").classList.remove("paused");
+      }, 1200);
+      setTimeout(() => {
         document.getElementById("vanessaText").classList.add("show");
-        document.getElementById("akosText").classList.add("show");
-      }, 4000); // Matches button slide animation time
+      }, 5500); // Matches button slide animation time
       startAnimation();
+      setTimeout(() => {
+        document.getElementById("akosText").classList.add("show");
+      }, 8000); // Matches button slide animation time
     } else {
       // Add any additional code to stop or reset the animation here
       stopAnimation();
@@ -31,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }, 1000);
 
   }
-
+  document.getElementById("flowerContainer").classList.add("paused");
   // Function to stop or reset the animation
   function stopAnimation() {
   }
