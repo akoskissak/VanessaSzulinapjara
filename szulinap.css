@@ -53,7 +53,7 @@
 /* Floating hearts effect */
 .btn::before,
 .btn::after {
-  content: "💖";
+  content: "❤";
   position: absolute;
   animation: float 2s infinite ease-in-out;
   opacity: 0;
@@ -111,7 +111,7 @@
   font-family: 'Dancing Script', cursive;
   text-align: center;
   opacity: 0;
-  transition: opacity 1s ease, transform 1s ease, letter-spacing 0.7s ease;
+  transition: opacity 1.5s ease, transform 1.5s ease, letter-spacing 0.7s ease;
   position: fixed;
   top: 75px;
   z-index: 1000;
@@ -142,7 +142,7 @@
   opacity: 0;
   transition: opacity 1s ease, transform 1s ease;
   position: fixed;
-  top: 760px;
+  top: 300px;
   z-index: 1000;
   max-width: 600px;
 }
@@ -1146,6 +1146,6 @@ mask-image: linear-gradient(to top, transparent 40%, #07975b 80%) !important;
     transform: scale(0);
   }
 }
-.not-loaded * {
+#flowerContainer.paused * {
   animation-play-state: paused !important;
 }
