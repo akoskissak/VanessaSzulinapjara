@@ -20,7 +20,7 @@
 }
 
 .button-container.slide-to-top {
-  top: 80px;
+  top: 60px;
 }
 
 .btn {
@@ -106,14 +106,14 @@
 
 .vanessa {
   margin-top: 20px;
-  font-size: 35px;
+  font-size: 33px;
   color: #ff66a3;
   font-family: 'Dancing Script', cursive;
   text-align: center;
   opacity: 0;
   transition: opacity 1s ease, transform 1s ease, letter-spacing 0.7s ease;
   position: fixed;
-  top: 100px;
+  top: 75px;
   z-index: 1000;
   max-width: 370px;
   width: 100%;
