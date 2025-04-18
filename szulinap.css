@@ -20,24 +20,24 @@
 }
 
 .button-container.slide-to-top {
-  top: 80px; /* Adjust as needed */
+  top: 100px; /* Adjust as needed */
 }
 
 .btn {
-  background: linear-gradient(135deg, #ff7eb9, #ff65a3);
+  background: linear-gradient(180deg, #ff7eb9, #ff65a3);
   border: none;
   color: white;
-  padding: 16px 36px;
-  font-size: 18px;
+  padding: 30px 40px;
+  font-size: 50px;
   cursor: pointer;
-  border-radius: 30px;
+  border-radius: 50px;
   position: relative;
   overflow: hidden;
   box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
   animation: heartbeat 1.5s infinite ease-in-out;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   font-family: 'Comic Sans MS', 'Brush Script MT', cursive;
-  width: 300px;
+  width: 700px;
 }
 
 .btn:hover {
@@ -57,12 +57,12 @@
   position: absolute;
   animation: float 4s infinite ease-in-out;
   opacity: 0;
-  font-size: 16px;
+  font-size: 33px;
   pointer-events: none;
 }
 
 .btn::before {
-  top: -10px;
+  top: 50px;
   left: 10%;
   animation-delay: 0s;
 }
@@ -70,7 +70,7 @@
 .btn::after {
   top: -10px;
   left: 80%;
-  animation-delay: 2.5s;
+  animation-delay: 2.0s;
 }
 
 /* Heartbeat animation */
@@ -105,8 +105,8 @@
 }
 
 .vanessa {
-  margin-top: 20px;
-  font-size: 25px;
+  margin-top: 80px;
+  font-size: 80px;
   color: #ff66a3;
   font-family: 'Dancing Script', cursive;
   text-align: center;
@@ -116,10 +116,31 @@
   position: fixed;
   top: 100px;
   z-index: 1000;
-  max-width: 600px;
+  max-width: 1000px;
 }
 
 .vanessa.show {
+  opacity: 1;
+  transform: translateY(10px);
+  visibility: visible;
+}
+
+.akos {
+  margin-top: 80px;
+  font-size: 80px;
+  color: #ff66a3;
+  font-family: 'Dancing Script', cursive;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s ease, transform 1s ease;
+  /* Ensure the text is placed properly below the button */
+  position: fixed;
+  top: 2200px;
+  z-index: 1000;
+  max-width: 600px;
+}
+
+.akos.show {
   opacity: 1;
   transform: translateY(10px);
   visibility: visible;

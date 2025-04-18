@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!flowerContainer.classList.contains("hidden")) {
       setTimeout(() => {
         document.getElementById("vanessaText").classList.add("show");
+        document.getElementById("akosText").classList.add("show");
       }, 3000); // Matches button slide animation time
       startAnimation();
     } else {
